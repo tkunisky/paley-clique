@@ -1,0 +1,478 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\begin{thebibliography}{CGVTvH26}
+
+\bibitem[ACD{\etalchar{+}}21]{ACDGM-2021-FreenessOverDiagonal}
+Benson Au, Guillaume C{\'e}bron, Antoine Dahlqvist, Franck Gabriel, and Camille
+  Male.
+\newblock Freeness over the diagonal for large random matrices.
+\newblock {\em The Annals of Probability}, 49(1):157--179, 2021.
+
+\bibitem[AF14]{AF-2014-AsymptoticallyLiberatingSequences}
+Greg~W. Anderson and Brendan Farrell.
+\newblock Asymptotically liberating sequences of random unitary matrices.
+\newblock {\em Advances in Mathematics}, 255:381--413, 2014.
+
+\bibitem[Alp26]{Alpoge-2026-RemarkRiemannHypothesis}
+Levent Alp{\"o}ge.
+\newblock Remark.
+\newblock Note announcing a {Lean}~4 proof of the {Riemann} Hypothesis and
+  {Generalized Riemann Hypothesis}, \url{https://alpo.ge/remark.pdf}, 2026.
+
+\bibitem[BBvH23]{BBvH-2023-MatrixConcentrationFreeProbability}
+Afonso~S. Bandeira, March~T. Boedihardjo, and Ramon van Handel.
+\newblock Matrix concentration inequalities and free probability.
+\newblock {\em Inventiones Mathematicae}, 234(1):419--487, 2023.
+
+\bibitem[BDF{\etalchar{+}}11]{BDFKK-2011-ExplicitRIP}
+Jean Bourgain, Stephen~J. Dilworth, Kevin Ford, Sergei Konyagin, and Denka
+  Kutzarova.
+\newblock Explicit constructions of {RIP} matrices and related problems.
+\newblock {\em Duke Mathematical Journal}, 159(1):145--185, 2011.
+
+\bibitem[BDR88]{BDR-1988-CliqueNumbersPaleyGraphs}
+I.~Broere, D.~D{\"o}man, and J.~N. Ridley.
+\newblock The clique numbers and chromatic numbers of certain {Paley} graphs.
+\newblock {\em Quaestiones Mathematicae}, 11(1):91--93, 1988.
+
+\bibitem[BFMW13]{BFMW-2013-DeterministicRIP}
+Afonso~S. Bandeira, Matthew Fickus, Dustin~G. Mixon, and Percy Wong.
+\newblock The road to deterministic matrices with the restricted isometry
+  property.
+\newblock {\em Journal of Fourier Analysis and Applications}, 19(6):1123--1149,
+  2013.
+
+\bibitem[BKNN{\etalchar{+}}26]{BKNPW-2026-MatrixConcentrationFockSpaces}
+Afonso~S. Bandeira, Dmitriy Kunisky, Petar Nizi{\'c}-Nikolac, Lucas Pesenti,
+  and Robert Wang.
+\newblock Matrix concentration and equivalent operators on {Fock} spaces.
+\newblock \href{https://arxiv.org/abs/2610.01982}{arXiv:2610.01982}, 2026.
+
+\bibitem[BKP16]{BKP-2016-OptimizationNonCommuting}
+Sabine Burgdorf, Igor Klep, and Janez Povh.
+\newblock {\em Optimization of Polynomials in Non-Commuting Variables}.
+\newblock SpringerBriefs in Mathematics. Springer, Cham, 2016.
+
+\bibitem[Blo84]{Blokhuis-1984-SquareDifferences}
+Aart Blokhuis.
+\newblock On subsets of {$GF(q^2)$} with square differences.
+\newblock {\em Indagationes Mathematicae (Proceedings)}, 87(4):369--372, 1984.
+
+\bibitem[BLS96]{BLS-1996-ConditionallyFreeRandomVariables}
+Marek Bo{\.z}ejko, Michael Leinert, and Roland Speicher.
+\newblock Convolution and limit theorems for conditionally free random
+  variables.
+\newblock {\em Pacific Journal of Mathematics}, 175(2):357--388, 1996.
+
+\bibitem[BMM17]{BMM-2017-ConditionalRIP}
+Afonso~S. Bandeira, Dustin~G. Mixon, and Joel Moreira.
+\newblock A conditional construction of restricted isometries.
+\newblock {\em International Mathematics Research Notices}, 2017(2):372--381,
+  2017.
+
+\bibitem[BMR13]{BMR-2013-SquaresDifferenceSets}
+Christine Bachoc, M{\'a}t{\'e} Matolcsi, and Imre~Z. Ruzsa.
+\newblock Squares and difference sets in finite fields.
+\newblock {\em Integers}, 13:A77, 2013.
+
+\bibitem[BMS17]{BMS-2017-AnalyticSubordination}
+Serban~T. Belinschi, Tobias Mai, and Roland Speicher.
+\newblock Analytic subordination theory of operator-valued free additive
+  convolution and the solution of a general random matrix problem.
+\newblock {\em Journal f{\"u}r die reine und angewandte Mathematik},
+  732:21--53, 2017.
+
+\bibitem[Bou12]{Bourgain-2012-ModularHyperbolas}
+Jean Bourgain.
+\newblock A modular {Szemerédi--Trotter} theorem for hyperbolas.
+\newblock {\em Comptes Rendus Mathématique}, 350(17--18):793--796, 2012.
+
+\bibitem[CB04]{CrawleyBoevey-2004-IndecomposableParabolicBundles}
+William Crawley-Boevey.
+\newblock Indecomposable parabolic bundles and the existence of matrices in
+  prescribed conjugacy class closures with product equal to the identity.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 100:171--207,
+  2004.
+
+\bibitem[CDG24]{CDG-2024-FreenessTypeBConditionalFreeness}
+Guillaume Cébron, Antoine Dahlqvist, and Franck Gabriel.
+\newblock Freeness of type {$B$} and conditional freeness for random matrices.
+\newblock {\em Indiana University Mathematics Journal}, 73(3):1207--1252, 2024.
+
+\bibitem[CGVTvH26]{CGVTvH-2026-NewApproachStrongConvergence}
+Chi-Fang Chen, Jorge Garza-Vargas, Joel~A. Tropp, and Ramon van Handel.
+\newblock A new approach to strong convergence.
+\newblock {\em Annals of Mathematics}, 203(2):555--602, 2026.
+
+\bibitem[CM14]{CM-2014-StrongAsymptoticFreenessHaarDeterministic}
+Beno{\^i}t Collins and Camille Male.
+\newblock The strong asymptotic freeness of {Haar} and deterministic matrices.
+\newblock {\em Annales scientifiques de l'{\'E}cole normale sup{\'e}rieure},
+  47(1):147--163, 2014.
+
+\bibitem[Coh88]{Cohen-1988-CliqueNumbersPaley}
+Stephen~D. Cohen.
+\newblock Clique numbers of {Paley} graphs.
+\newblock {\em Quaestiones Mathematicae}, 11(2):225--231, 1988.
+
+\bibitem[CVVE12]{CVE-2012-PartialFreenessRandomMatrices}
+Jiahao Chen, Troy Van~Voorhis, and Alan Edelman.
+\newblock Partial freeness of random matrices.
+\newblock \href{https://arxiv.org/abs/1204.2257}{arXiv:1204.2257}, 2012.
+
+\bibitem[CY26]{CollinsYamagishi-2026-SudakovFerniqueLehnerEdgeBounds}
+Beno{\^i}t Collins and Yuta Yamagishi.
+\newblock A {Sudakov--Fernique} proof of {Lehner}-type edge bounds for
+  matrix-valued {GUE} sums.
+\newblock \href{https://arxiv.org/abs/2606.21137}{arXiv:2606.21137}, 2026.
+
+\bibitem[CYY26]{CYY-2026-AdditiveDecompositionsDifferentialIdentities}
+Albert Cochrane, Chi~Hoi Yip, and Semin Yoo.
+\newblock Additive decompositions of multiplicative subgroups via differential
+  identities.
+\newblock \href{https://arxiv.org/abs/2608.02568}{arXiv:2608.02568}, 2026.
+
+\bibitem[DBSW21]{BSW-2021-ProductDirectionsGaloisPaley}
+Daniel Di~Benedetto, J{\'o}zsef Solymosi, and Ethan~P. White.
+\newblock On the directions determined by a {Cartesian} product in an affine
+  {Galois} plane.
+\newblock {\em Combinatorica}, 41(6):755--763, 2021.
+
+\bibitem[Del80]{Deligne-1980-WeilII}
+Pierre Deligne.
+\newblock La conjecture de {Weil}. {II}.
+\newblock {\em Publications Mathématiques de l'IHÉS}, 52:137--252, 1980.
+
+\bibitem[DGJ{\etalchar{+}}26]{DGJLMP-2026-WeilConjectures}
+Bin Dong, Nailin Guan, Jiedong Jiang, Ruochuan Liu, Christian Merten, Xiangyu
+  Pan, Tingxiao Shi, Bin Wu, Edison Xie, and Wei Yang.
+\newblock Weil conjectures in {Lean}~4.
+\newblock GitHub repository,
+  \url{https://github.com/formal-arithmetic-geometry/weil-conjectures}, 2026.
+
+\bibitem[DK19]{DavidsonKakariadis-2020-ProofBoca}
+Kenneth~R. Davidson and Evgenios T.~A. Kakariadis.
+\newblock A proof of {Boca}'s theorem.
+\newblock {\em Proceedings of the Royal Society of Edinburgh Section A:
+  Mathematics}, 149(4):869--876, 2019.
+
+\bibitem[DR03]{DR-2003-OnMiddleConvolution}
+Michael Dettweiler and Stefan Reiter.
+\newblock On the middle convolution.
+\newblock \href{https://arxiv.org/abs/math/0305311}{arXiv:math/0305311}, 2003.
+
+\bibitem[Exo]{Exoo-PaleyIndependenceNumbers}
+Geoffrey Exoo.
+\newblock More independence numbers for {Paley} graphs.
+\newblock Web page, Indiana State University.
+\newblock \url{http://isu.indstate.edu/ge/PALEY/index.html}.
+
+\bibitem[Far11]{Farrell-2011-RestrictionsDFTMatrices}
+Brendan Farrell.
+\newblock Limiting empirical singular value distribution of restrictions of
+  discrete {Fourier} transform matrices.
+\newblock {\em Journal of Fourier Analysis and Applications}, 17(4):733--753,
+  2011.
+
+\bibitem[FFK21]{FFK-2021-ArithmeticFourierTransformsFiniteFields}
+Arthur Forey, Javier Fres{\'a}n, and Emmanuel Kowalski.
+\newblock Arithmetic {Fourier} transforms over finite fields: generic
+  vanishing, convolution, and equidistribution.
+\newblock \href{https://arxiv.org/abs/2109.11961}{arXiv:2109.11961}, 2021.
+
+\bibitem[FKMS16]{FKMS-Applied}
+{\'E}tienne Fouvry, Emmanuel Kowalski, Philippe Michel, and Will Sawin.
+\newblock Lectures on applied {$\ell$}-adic cohomology.
+\newblock Extended notes for the 2016 Arizona Winter School, 2016.
+\newblock \url{https://people.math.ethz.ch/~kowalski/applied-ell-adic.pdf}.
+
+\bibitem[GJKP26]{GJKP-2026-UniversalityFirstOrderMethods}
+Nicola Gorini, Chris Jones, Dmitriy Kunisky, and Lucas Pesenti.
+\newblock Universality of first-order methods on random and deterministic
+  matrices.
+\newblock \href{https://arxiv.org/abs/2604.11729}{arXiv:2604.11729}, 2026.
+
+\bibitem[GLV09]{GLV-2009-BlockDiagonalSDPPaleyClique}
+Neboj{\v{s}}a Gvozdenovi{\'c}, Monique Laurent, and Frank Vallentin.
+\newblock Block-diagonal semidefinite programming hierarchies for 0/1
+  programming.
+\newblock {\em Operations Research Letters}, 37(1):27--31, 2009.
+
+\bibitem[GP26]{GP-2026-ExactSubgraphHierarchyPaley}
+Elisabeth Gaar and Dunja Pucher.
+\newblock The exact subgraph hierarchy and its vertex-transitive variant for
+  the stable set problem for {Paley} graphs.
+\newblock {\em Discrete Applied Mathematics}, 379:523--541, 2026.
+
+\bibitem[GR90]{GR-1990-LowerBoundsLeastQNR}
+Sidney~West Graham and C.~J. Ringrose.
+\newblock Lower bounds for least quadratic non-residues.
+\newblock In {\em Analytic Number Theory}, volume~85 of {\em Progress in
+  Mathematics}, pages 269--309. Birkh{\"a}user, 1990.
+
+\bibitem[HP21]{HP-2021-SumsetsPaleyClique}
+Brandon Hanson and Giorgis Petridis.
+\newblock Refined estimates concerning sumsets contained in the roots of unity.
+\newblock {\em Proceedings of the London Mathematical Society},
+  122(3):353--358, 2021.
+
+\bibitem[Kal25]{Kalmynin-2025-AdditiveIrreducibilityMultiplicativeSubgroups}
+Alexander Kalmynin.
+\newblock On additive irreducibility of multiplicative subgroups.
+\newblock \href{https://arxiv.org/abs/2504.10202}{arXiv:2504.10202}, 2025.
+
+\bibitem[Kat96]{Katz-1996-RigidLocalSystems}
+Nicholas~M. Katz.
+\newblock {\em Rigid Local Systems}, volume 139 of {\em Annals of Mathematics
+  Studies}.
+\newblock Princeton University Press, 1996.
+
+\bibitem[Kat12]{Katz-2012-ConvolutionEquidistribution}
+Nicholas~M. Katz.
+\newblock {\em Convolution and Equidistribution: Sato-Tate Theorems for
+  Finite-Field Mellin Transforms}, volume 180 of {\em Annals of Mathematics
+  Studies}.
+\newblock Princeton University Press, 2012.
+
+\bibitem[KLW13]{KLW-2013-TreesFiniteConeType}
+Matthias Keller, Daniel Lenz, and Simone Warzel.
+\newblock On the spectral theory of trees with finite cone type.
+\newblock {\em Israel Journal of Mathematics}, 194(1):107--135, 2013.
+
+\bibitem[KM23]{KM-2023-SDPCliquePaley}
+Vladimir~A. Kobzar and Krishnan Mody.
+\newblock Revisiting block-diagonal {SDP} relaxations for the clique number of
+  the {Paley} graphs.
+\newblock In {\em 2023 International Conference on Sampling Theory and
+  Applications (SampTA)}, pages 1--5, 2023.
+
+\bibitem[Kun23]{Kunisky-2023-MANOVAProductsProjections}
+Dmitriy Kunisky.
+\newblock Generic {MANOVA} limit theorems for products of projections.
+\newblock \href{https://arxiv.org/abs/2301.09543}{arXiv:2301.09543}, 2023.
+
+\bibitem[Kun25]{Kunisky-2025-SpectralPseudorandomnessPaley}
+Dmitriy Kunisky.
+\newblock Spectral pseudorandomness and the road to improved clique number
+  bounds for {Paley} graphs.
+\newblock {\em Experimental Mathematics}, 34(4), 2025.
+
+\bibitem[Kun26a]{Kunisky-2026-LehnerFormulasSemidefiniteProgramming}
+Dmitriy Kunisky.
+\newblock Lehner's operator norm formulas, semidefinite programming, and spiked
+  matrix models.
+\newblock \href{https://arxiv.org/abs/2606.14687}{arXiv:2606.14687}, 2026.
+
+\bibitem[Kun26b]{Kunisky-2026-LiebPermanentalDominance}
+Dmitriy Kunisky.
+\newblock Lieb's permanental dominance conjecture for immanants.
+\newblock AI-generated manuscript with {Lean}~4 formalization orchestrated by
+  D.\ Kunisky, \url{https://hexagonmath.org/2612.02081}, 2026.
+\newblock GitHub release v2.0.0:
+  \url{https://github.com/tkunisky/lieb-permanental-dominance}.
+
+\bibitem[KY23]{KY-2023-Degree4SOSPaley}
+Dmitriy Kunisky and Xifan Yu.
+\newblock A degree 4 sum-of-squares lower bound for the clique number of the
+  {Paley} graph.
+\newblock In {\em 38th Computational Complexity Conference (CCC 2023)}, volume
+  264 of {\em Leibniz International Proceedings in Informatics (LIPIcs)}, pages
+  30:1--30:25, 2023.
+
+\bibitem[Le26]{Le-2026-PlanarAlgebraicZarankiewiczPrimeFields}
+Quang-Ham Le.
+\newblock A planar algebraic {Zarankiewicz} theorem over prime fields.
+\newblock \href{https://arxiv.org/abs/2609.33327}{arXiv:2609.33327}, 2026.
+
+\bibitem[Leh99]{Lehner-1999-NormsFreeOperatorsMatrixCoefficients}
+Franz Lehner.
+\newblock Computing norms of free operators with matrix coefficients.
+\newblock {\em American Journal of Mathematics}, 121(3):453--486, 1999.
+
+\bibitem[Lew26]{Lewko-2026-SzemerediTrotterArbitraryFields}
+Mark Lewko.
+\newblock A {Szemer{\'e}di--Trotter} theorem in arbitrary fields.
+\newblock \href{https://arxiv.org/abs/2609.27023}{arXiv:2609.27023}, 2026.
+
+\bibitem[Lov79]{Lovasz-1979-ShannonCapacityGraph}
+L{\'a}szl{\'o} Lov{\'a}sz.
+\newblock On the {Shannon} capacity of a graph.
+\newblock {\em IEEE Transactions on Information Theory}, 25(1):1--7, 1979.
+
+\bibitem[Mix15]{Mixon-2015-ExplicitRIPSurvey}
+Dustin~G. Mixon.
+\newblock Explicit matrices with the restricted isometry property: breaking the
+  square-root bottleneck.
+\newblock In {\em Compressed Sensing and its Applications}, Applied and
+  Numerical Harmonic Analysis, pages 389--417. Birkh\"{a}user/Springer, Cham,
+  2015.
+
+\bibitem[MMP19]{MMP-2019-LPCliquesPaley}
+Mark Magsino, Dustin~G. Mixon, and Hans Parshall.
+\newblock Linear programming bounds for cliques in {Paley} graphs.
+\newblock In {\em Wavelets and Sparsity XVIII}, volume 11138 of {\em
+  Proceedings of SPIE}, page 111381H, 2019.
+
+\bibitem[MMP21]{MMP-2021-KestenMcKayPaleyETF}
+Mark Magsino, Dustin~G. Mixon, and Hans Parshall.
+\newblock {Kesten--McKay} law for random subensembles of {P}aley equiangular
+  tight frames.
+\newblock {\em Constructive Approximation}, 53(2):381--402, 2021.
+
+\bibitem[MPRN{\etalchar{+}}19]{MPRRS-2019-SumProductGrowthFields}
+Brendan Murphy, Giorgis Petridis, Oliver Roche-Newton, Misha Rudnev, and
+  Ilya~D. Shkredov.
+\newblock New results on sum-product type growth over fields.
+\newblock {\em Mathematika}, 65(3):588--642, 2019.
+
+\bibitem[MPW23]{MPW-2023-PointConicIncidenceBoundFp}
+Ali Mohammadi, Thang Pham, and Audie Warren.
+\newblock A point-conic incidence bound and applications over {$\mathbb{F}_p$}.
+\newblock {\em European Journal of Combinatorics}, 107:103596, 2023.
+
+\bibitem[Mra17]{Mrazovic-2017-RandomModelPaleyGraph}
+Rudi Mrazovi{\'c}.
+\newblock A random model for the {Paley} graph.
+\newblock {\em The Quarterly Journal of Mathematics}, 68(1):193--206, 2017.
+
+\bibitem[MX26]{MX-2026-SzemerediTrotterFiniteField}
+Changxing Miao and Rui Xie.
+\newblock The {Szemer{\'e}di--Trotter} estimate in finite field with its
+  applications.
+\newblock \href{https://arxiv.org/abs/2609.35190}{arXiv:2609.35190}, 2026.
+
+\bibitem[NS06]{NicaSpeicher-2006}
+Alexandru Nica and Roland Speicher.
+\newblock {\em Lectures on the Combinatorics of Free Probability}, volume 335
+  of {\em London Mathematical Society Lecture Note Series}.
+\newblock Cambridge University Press, 2006.
+
+\bibitem[NT15]{NetzerThom-2015-KazhdanSDP}
+Tim Netzer and Andreas Thom.
+\newblock {Kazhdan's} property {(T)} via semidefinite optimization.
+\newblock {\em Experimental Mathematics}, 24(3):371--374, 2015.
+
+\bibitem[{Ome}26]{TOI-2026-NecklaceEstimatesPaley}
+The {Omega Institute}.
+\newblock Kunisky's necklace estimate at arbitrary length and a power-saving
+  count of {Paley} local spectral outliers.
+\newblock Mathematical proof drafts posted by GitHub user AlyciaBHZ to
+  \texttt{trureturing-requests} issue 1007, December 2026.
+\newblock
+  \url{https://github.com/the-omega-institute/trureturing-requests/issues/1007}.
+
+\bibitem[Osh12]{Oshima-2012-FractionalCalculusWeylAlgebra}
+Toshio Oshima.
+\newblock {\em Fractional Calculus of {Weyl} Algebra and {Fuchsian}
+  Differential Equations}, volume~28 of {\em MSJ Memoirs}.
+\newblock Mathematical Society of Japan, Tokyo, 2012.
+
+\bibitem[Oza16]{Ozawa-2016-KazhdanPropertyT}
+Narutaka Ozawa.
+\newblock Noncommutative real algebraic geometry of {Kazhdan's} property {(T)}.
+\newblock {\em Journal of the Institute of Mathematics of Jussieu},
+  15(1):85--90, 2016.
+
+\bibitem[PNA10]{PNA-2010-NoncommutativePolynomialOptimization}
+Stefano Pironio, Miguel Navascu{\'e}s, and Antonio Ac{\'\i}n.
+\newblock Convergent relaxations of polynomial optimization problems with
+  noncommuting variables.
+\newblock {\em SIAM Journal on Optimization}, 20(5):2157--2180, 2010.
+
+\bibitem[PS98]{PS-1998-IncidencesPointsCurves}
+J{\'a}nos Pach and Micha Sharir.
+\newblock On the number of incidences between points and curves.
+\newblock {\em Combinatorics, Probability and Computing}, 7(1):121--127, 1998.
+
+\bibitem[Raz07]{Razborov-2007-FlagAlgebras}
+Alexander~A. Razborov.
+\newblock Flag algebras.
+\newblock {\em The Journal of Symbolic Logic}, 72(4):1239--1282, 2007.
+
+\bibitem[RL13]{RojasLeon-2011-LocalConvolution}
+Antonio Rojas-Le{\'o}n.
+\newblock Local convolution of {$\ell$}-adic sheaves on the torus.
+\newblock {\em Mathematische Zeitschrift}, 274(3--4):1211--1230, 2013.
+
+\bibitem[RW22]{RW-2022-IncidenceBoundsMobiusHyperbolae}
+Misha Rudnev and James Wheeler.
+\newblock On incidence bounds with {M}{\"o}bius hyperbolae in positive
+  characteristic.
+\newblock {\em Finite Fields and Their Applications}, 78:101978, 2022.
+
+\bibitem[SdZ18]{SdZ-2018-IncidenceComplexCurvesCartesianProducts}
+J{\'o}zsef Solymosi and Frank de~Zeeuw.
+\newblock Incidence bounds for complex algebraic curves on {Cartesian}
+  products.
+\newblock In {\em New Trends in Intuitive Geometry}, volume~27 of {\em Bolyai
+  Society Mathematical Studies}, pages 385--405. Springer, Berlin, 2018.
+
+\bibitem[Ser26]{Sernau-2026-GRHDirichletLFunctionsLean}
+Luke Sernau.
+\newblock {GRH} for {Dirichlet} {$L$}-functions, in {Lean}~4.
+\newblock GitHub repository, \url{https://github.com/lsernau/grh-lean}, 2026.
+
+\bibitem[She00]{Shearer-2000-PaleyIndependenceNumbers}
+James~B. Shearer.
+\newblock Independence numbers of {Paley} graphs.
+\newblock Web page, IBM Research, 2000.
+\newblock
+  \url{https://web.archive.org/web/20000815214259/http://www.research.ibm.com/people/s/shearer/indpal.html}.
+
+\bibitem[Spe98]{Speicher-1998-FreeProductAmalgamation}
+Roland Speicher.
+\newblock {\em Combinatorial Theory of the Free Product with Amalgamation and
+  Operator-Valued Free Probability Theory}, volume 132 of {\em Memoirs of the
+  American Mathematical Society}.
+\newblock American Mathematical Society, 1998.
+
+\bibitem[SS16]{SS-2016-IncidencesPointsVarietyPlanes}
+Micha Sharir and Noam Solomon.
+\newblock Incidences between points on a variety and planes in
+  {$\mathbb{R}^3$}.
+\newblock \href{https://arxiv.org/abs/1603.04823}{arXiv:1603.04823}, 2016.
+
+\bibitem[SSZ18]{SSZ-2018-PointCurveIncidencesComplexPlane}
+Adam Sheffer, Endre Szab{\'o}, and Joshua Zahl.
+\newblock Point-curve incidences in the complex plane.
+\newblock {\em Combinatorica}, 38(2):487--499, 2018.
+
+\bibitem[ST07]{ST-2007-NumberKRichTransformations}
+J{\'o}zsef Solymosi and G{\'a}bor Tardos.
+\newblock On the number of $k$-rich transformations.
+\newblock In {\em Proceedings of the Twenty-Third Annual Symposium on
+  Computational Geometry (SCG '07)}, pages 227--231, New York, 2007. ACM.
+
+\bibitem[vH25]{vanHandel-2025-StrongConvergencePhenomenon}
+Ramon van Handel.
+\newblock The strong convergence phenomenon.
+\newblock \href{https://arxiv.org/abs/2507.00346}{arXiv:2507.00346}, 2025.
+
+\bibitem[WSK24]{WSK-2024-BlockDiagonalSDPLowerBoundsPaley}
+Yifan Wang, Yanling Shen, and Vladimir~A. Kobzar.
+\newblock Lower bounds on block-diagonal {SDP} relaxations for the clique
+  number of the {Paley} graphs and their localizations.
+\newblock Preprint,
+  \url{https://people.math.osu.edu/kobzar.1/papers/paley.pdf}, 2024.
+
+\bibitem[WW23]{WW-2023-IncidencesMobiusTransformationsFp}
+Audie Warren and James Wheeler.
+\newblock Incidences of {M}{\"o}bius transformations in {$\mathbb{F}_p$}.
+\newblock {\em Discrete \& Computational Geometry}, 70(3):1025--1037, 2023.
+
+\bibitem[Yip22]{Yip-2022-CliqueNumberPaleyPrimePower}
+Chi~Hoi Yip.
+\newblock On the clique number of {Paley} graphs of prime power order.
+\newblock {\em Finite Fields and Their Applications}, 77:101930, 2022.
+
+\bibitem[Yu26]{Yu-2026-TwoProofsTightSzemerediTrotter}
+Hung-Hsun~Hans Yu.
+\newblock Two proofs and a tight {Szemer{\'e}di--Trotter} theorem.
+\newblock \href{https://arxiv.org/abs/2610.10649}{arXiv:2610.10649}, 2026.
+
+\bibitem[Zhi26]{Zhi-2026-MobiusExpansionPointwiseEnergyTransfer}
+Yao Zhi.
+\newblock {M{\"o}bius} expansion and pointwise energy transfer over arbitrary
+  fields.
+\newblock \href{https://arxiv.org/abs/2611.26661}{arXiv:2611.26661}, 2026.
+
+\end{thebibliography}

@@ -1,0 +1,30 @@
+{
+  "title": "The clique number of the Paley graph of sufficiently large prime order p is at most 0.583 sqrt(p)",
+  "owner": "tkunisky",
+  "repo": "paley-clique",
+  "slug": "paley-clique",
+  "authors": [
+    "Dmitriy Kunisky"
+  ],
+  "lean_ci_workflow": null,
+  "versions": [
+    {
+      "version": "v1",
+      "date": "2026-12-18",
+      "title": "The clique number of the Paley graph of sufficiently large prime order $p$ is at most $0.583\\sqrt{p}$",
+      "pdf": "releases/v1/paley-clique-v1.pdf",
+      "ots": "releases/v1/paley-clique-v1.pdf.ots",
+      "lean_manifest": "releases/v1/lean-manifest.sha256",
+      "lean_manifest_ots": "releases/v1/lean-manifest.sha256.ots",
+      "lean_status": "Lean 4.37.0-rc2, standard axioms only",
+      "pages": 133,
+      "summary": "Proves $\\omega(G_p) \\lt 0.58300\\sqrt{p}$ for all sufficiently large primes $p \\equiv 1 \\pmod{4}$, asymptotically improving on the Hanson–Petridis bound $\\omega(G_p) \\le (0.70711 + o(1))\\sqrt{p}$, fully formalized in Lean 4.",
+      "abstract": "For every prime p = 1 (mod 4), the Paley graph G_p has clique number satisfying omega(G_p) < 0.58300 * sqrt(p) for all sufficiently large p, strictly improving the Hanson-Petridis bound (sqrt(2p-1)+1)/2 ~ 0.70711 * sqrt(p). The proof combines a prime-field projective incidence bound, spectral forcing on triple localizations, a free probability model built from four involutions and six commuting signed Mellin axes, and a self-contained Weil II arithmetic open-word cancellation argument. The full proof is formalized and kernel-verified in Lean 4 with no external certificates.",
+      "hexagon": null,
+      "arxiv": null,
+      "zenodo": null,
+      "github_release": true,
+      "external_assets": []
+    }
+  ]
+}
