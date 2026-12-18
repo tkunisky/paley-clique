@@ -3,7 +3,7 @@
 <!-- release:start -->
 <div align="center">
 
-[![latest: v1](https://img.shields.io/badge/latest-v1-0b7285)](releases/v1/) [![PDF: v1](https://img.shields.io/badge/PDF-v1-0b7285)](releases/v1/paley-clique-v1.pdf) [![timestamps: OpenTimestamps](https://img.shields.io/badge/timestamps-OpenTimestamps-f7931a?logo=bitcoin&logoColor=white)](#checking-a-timestamp) [![Lean: Lean 4.37.0-rc2, standard axioms only](https://img.shields.io/badge/Lean-Lean%204.37.0--rc2%2C%20standard%20axioms%20only-2e7d32)](lean/)
+[![latest: v1](https://img.shields.io/badge/latest-v1-0b7285)](releases/v1/) [![PDF: v1](https://img.shields.io/badge/PDF-v1-0b7285)](releases/v1/paley-clique-v1.pdf) [![timestamps: OpenTimestamps](https://img.shields.io/badge/timestamps-OpenTimestamps-f7931a?logo=bitcoin&logoColor=white)](#checking-a-timestamp) [![Lean: Lean 4.37.0-rc2, standard axioms only](https://img.shields.io/badge/Lean-Lean%204.37.0--rc2%2C%20standard%20axioms%20only-2e7d32)](lean/) [![Hexagon: 2612.03978v1](https://img.shields.io/badge/Hexagon-2612.03978v1-5c4d9a)](https://hexagonmath.org/2612.03978v1)
 
 <sub>Latest: v1 (2026-12-18) · 133 pages · 1 version</sub>
 
@@ -13,7 +13,7 @@
 
 | Version | Date | PDF | OTS | Release | External | Summary |
 |---|---|---|---|---|---|---|
-| `v1` | 2026-12-18 | [PDF](releases/v1/paley-clique-v1.pdf) | [.ots](releases/v1/paley-clique-v1.pdf.ots) | [v1](https://github.com/tkunisky/paley-clique/releases/tag/v1) | - | Proves $\omega(G_p) \lt 0.58300\sqrt{p}$ for all sufficiently large primes $p \equiv 1 \pmod{4}$, asymptotically improving on the Hanson–Petridis bound $\omega(G_p) \le (0.70711 + o(1))\sqrt{p}$, fully formalized in Lean 4. |
+| `v1` | 2026-12-18 | [PDF](releases/v1/paley-clique-v1.pdf) | [.ots](releases/v1/paley-clique-v1.pdf.ots) | [v1](https://github.com/tkunisky/paley-clique/releases/tag/v1) | [Hexagon](https://hexagonmath.org/2612.03978v1) | Proves $\omega(G_p) \lt 0.58300\sqrt{p}$ for all sufficiently large primes $p \equiv 1 \pmod{4}$, asymptotically improving on the Hanson–Petridis bound $\omega(G_p) \le (0.70711 + o(1))\sqrt{p}$, fully formalized in Lean 4. |
 
 <details>
 <summary>BibTeX (v1)</summary>
@@ -23,8 +23,8 @@
   author       = {Dmitriy Kunisky},
   title        = {{The clique number of the Paley graph of sufficiently large prime order $p$ is at most $0.583\sqrt{p}$}},
   year         = {2026},
-  howpublished = {\url{https://github.com/tkunisky/paley-clique/tree/v1}},
-  note         = {Version v1, released 2026-12-18},
+  howpublished = {Hexagon preprint \texttt{hexagon:2612.03978v1}},
+  note         = {Version v1, \url{https://github.com/tkunisky/paley-clique/tree/v1}},
 }
 ```
 
