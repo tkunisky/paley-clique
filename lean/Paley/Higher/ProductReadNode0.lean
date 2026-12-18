@@ -1,0 +1,42 @@
+/-
+Copyright (c) 2026 Dmitriy Kunisky and contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+module
+
+public import Paley.Higher.ProductExchangeData
+public import Paley.Higher.ProductNode0ChainCert
+
+import Mathlib.Tactic
+
+/-!
+Check all coefficients in the shifted pencil at node 0.
+-/
+
+@[expose] public section
+
+set_option autoImplicit false
+set_option linter.mathlibStandardSet true
+
+namespace Paley.Higher.WideCert.Product
+
+open Paley.Tree Paley.Tree.Cholesky PairCert.Product
+open FourAxis.ProductRule
+
+noncomputable section
+
+open ProductNode0
+
+set_option maxHeartbeats 0 in
+-- Two matrices of order twelve at each of nine degrees.
+theorem agreeNode0 : MatchNode rat supp 7 0 lineDen base slope := by
+  unfold MatchNode Matches
+  simp only [agree_iff]
+  decide +kernel
+
+theorem check_0 : NodeCheck spec supp.real 7 0 (account lineDen toll) :=
+  node_check agreeNode0 (fun _ => Toll.positive) (fun _ => chain_positive)
+
+end
+
+end Paley.Higher.WideCert.Product

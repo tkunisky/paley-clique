@@ -1,0 +1,30 @@
+name = "paley"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Paley"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0-rc2"
+
+[[require]]
+name = "weil-conjectures"
+git = "https://github.com/formal-arithmetic-geometry/weil-conjectures"
+rev = "3b6ea4cfeef56283975f17e5f86c245fa04bd2a6"
+
+[[lean_lib]]
+name = "Paley"
+globs = ["Paley.*"]
+
+[[lean_lib]]
+name = "PaleyChallenges"
+globs = ["PaleyChallenges.+"]

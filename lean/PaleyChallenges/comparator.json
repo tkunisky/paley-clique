@@ -1,0 +1,22 @@
+{
+  "challenge_module": "PaleyChallenges.Challenge",
+  "solution_module": "PaleyChallenges.Solution",
+  "theorem_names": [
+    "Paley.Challenge.main",
+    "Paley.Challenge.main_c59395",
+    "Paley.Challenge.paleyCliqueConst_lt_c583",
+    "Paley.Challenge.paleyCliqueConst_lt_c58485",
+    "Paley.Challenge.cliqueBound_c70711_hansonPetridis",
+    "Paley.Challenge.weak_spectral_pseudorandomness",
+    "Paley.Challenge.rich_projectivities",
+    "Paley.Challenge.pure_mellin_law",
+    "Paley.Challenge.necklace_estimate",
+    "Paley.Challenge.mellin_marginal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
